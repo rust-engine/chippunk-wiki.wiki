@@ -2,6 +2,8 @@ In universe of ChipPunk exists a dime and a dozen of corporations. Though, there
 
 ***
 
+## In-Game Mega-Corporations 
+
 In-game, there'll be represented only 5 of Mega-Corporations, those being:
 - Kakuho, private and corporate security contractor.
 - SecuriTech, high-grade weapon and armor manufacturing conglomerate.
